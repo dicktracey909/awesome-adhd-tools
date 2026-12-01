@@ -94,6 +94,7 @@ Time blindness, the difficulty of feeling time pass, is one of ADHD's most disru
 - [Due](https://www.dueapp.com/) - Reminders that repeat every few minutes until you act. Sounds annoying. Works brilliantly for ADHD.
 - [FocusNest](https://alexeysamosadov.github.io/focusnest/) - Free, no-account focus timer where time shrinks as a big ring and only one task shows at a time. Runs in the browser and works offline.
 - [JotBud Time Blindness Test](https://jotbud.com/time-blindness-test) - Free three-minute test: four timing rounds and eight questions show how far your sense of time drifts. Not a diagnosis.
+- [Meeting Ringer](https://meetingringer.com/) - Desktop incoming-call alarm that rings loudly over your screen before Google Meet, Zoom, and Teams meetings until you join or snooze, helping counter time blindness during hyperfocus. Free for personal email accounts.
 
 ---
 
