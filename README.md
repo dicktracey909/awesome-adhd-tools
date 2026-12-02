@@ -85,6 +85,7 @@ Many ADHD adults have tried app after app. The pattern: excited download, enthus
 - [Ripple](https://ripplefocus.github.io/en/) - Free Android app blocker built around impulse control. Loosening a rule starts a 15-minute cooldown, which gives the urge time to pass. It can block just Shorts and Reels inside YouTube and Instagram.
 - [Onus](https://onus.page/) - Website blocker for Chrome and Edge where work earns play: 25 minutes on work sites buys 10 minutes on blocked ones. Built for people who keep switching hard blockers off. Free plan, paid yearly plan.
 - [Open Stay Focused](https://github.com/xingwudao/open-stay-focused) - Open-source Chrome extension that gives website groups a daily time budget with a live countdown. No account, and browsing data stays on your computer.
+- [Veil](https://yorben.me/veil/) - Free, open-source Mac app that covers the whole screen in frost, except the one or two apps you're working in. A third app has to ask to replace one of them, which puts a pause between the impulse to switch and the switch.
 
 ### Time Blindness Tools
 
