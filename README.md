@@ -70,6 +70,7 @@ Many ADHD adults have tried app after app. The pattern: excited download, enthus
 
 - [Brain.fm](https://www.brain.fm/) - Music designed for focus. Many ADHD adults swear by it.
 - [Endel](https://endel.io/) - Adaptive soundscapes that respond to time, weather, and heart rate.
+- [FocusMix](https://focusmix.id.vn/en) - Free, ad-free ambient sound mixer with Brown Noise, rain, CC0 Lo-fi radio, and Pomodoro timer.
 - [myNoise](https://mynoise.net/) - Highly customizable noise generators. White noise, rain, café ambiance. Free.
 
 ### Focus Timers
