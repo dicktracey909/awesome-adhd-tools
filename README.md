@@ -32,6 +32,7 @@ The biggest ADHD bottleneck is often working memory, not motivation. These tools
 - [Otter.ai](https://otter.ai/) - AI meeting transcription. Stop trying to listen and take notes at the same time.
 - [NotchLive](https://notchlive.app/) - Live captions for Mac that keep the last few lines on screen, so you can pick up the thread of a meeting after your attention drifts. Speech recognition runs on the Mac; captions are free, saved transcripts are paid.
 - [Notion](https://www.notion.com/) - Powerful but dangerous for ADHD. Works if someone else sets up the system. Fails if you spend three hours designing templates instead of doing things.
+- [Knovum](https://github.com/madebyzan/knovum) - Say the thought instead of typing it. It transcribes and indexes everything on your own machine, so one half-remembered word from last month is enough to pull a note back.
 
 ### Why Capture Matters for ADHD
 
