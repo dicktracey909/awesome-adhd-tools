@@ -31,6 +31,7 @@ The biggest ADHD bottleneck is often working memory, not motivation. These tools
 - [Google Keep](https://keep.google.com/) - Quick notes that sync everywhere. Checkboxes, voice memos, image capture. Low enough friction for ADHD brains.
 - [Otter.ai](https://otter.ai/) - AI meeting transcription. Stop trying to listen and take notes at the same time.
 - [NotchLive](https://notchlive.app/) - Live captions for Mac that keep the last few lines on screen, so you can pick up the thread of a meeting after your attention drifts. Speech recognition runs on the Mac; captions are free, saved transcripts are paid.
+- [Lector](https://lector.page/) - Offline Android EPUB and PDF reader that pairs natural local text-to-speech with word-by-word highlighting, bold word starts, and focus-line dimming to reduce reading drift. Free tier includes 15 min/day of Studio HD voices and unlimited system TTS with no account required.
 - [Notion](https://www.notion.com/) - Powerful but dangerous for ADHD. Works if someone else sets up the system. Fails if you spend three hours designing templates instead of doing things.
 
 ### Why Capture Matters for ADHD
