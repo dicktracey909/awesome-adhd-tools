@@ -120,6 +120,7 @@ Body doubling means working alongside another person. Many people with ADHD find
 - [Flow Club](https://www.flow.club/) - Group coworking sessions with hosts. More structured than Focusmate.
 - [FLOWN](https://flown.com/) - Deep work sessions with facilitators. Premium.
 - [Dopastep](https://dopastep.com/) - Drop-in focus rooms with no camera and no booking. Free, and splits the task you're avoiding into two-minute steps.
+- [MySession](https://mysession.club) - Browser-based body doubling and virtual coworking, with 24/7 rooms plus scheduled group and one-on-one focus sessions. Freemium: first 15 sessions free, then paid.
 
 ---
 
