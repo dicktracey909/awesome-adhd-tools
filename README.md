@@ -158,6 +158,7 @@ Many adults with ADHD describe intense emotional pain from perceived rejection o
 - [ASRS v1.1 Screener](https://www.hcp.med.harvard.edu/ncs/asrs.php) - WHO Adult ADHD Self-Report Scale. Free screening tool (not a diagnosis).
 - [Masked But Aware AuDHD Test](https://www.maskedbutaware.nl/en/tools/audhd-test) - Free 28-question reflection tool that separates ADHD-related patterns from autistic patterns and where they conflict. Not a validated diagnostic test; no account, answers stay in the browser.
 - [Psychology Today Directory](https://www.psychologytoday.com/us/therapists/adhd) - Find ADHD-specialized therapists.
+- [AuDHDTest.org](https://audhdtest.org/test) - Free 16-question screening tool combining the AQ-10 for autistic traits and ASRS v1.1 for adult ADHD. Not a diagnosis; an email is required to view scores, answers are stored server-side, and optional paid reports are AI-generated.
 
 ---
 
