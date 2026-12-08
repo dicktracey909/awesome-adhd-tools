@@ -136,6 +136,11 @@ ADHD isn't just attention. It also affects emotion regulation, sensitivity to re
 
 Many adults with ADHD describe intense emotional pain from perceived rejection or criticism, often called rejection sensitive dysphoria. It is not a formal diagnosis, but naming it helps many people notice it and manage it.
 
+- [Cleveland Clinic: Rejection Sensitive Dysphoria](https://my.clevelandclinic.org/health/diseases/24099-rejection-sensitive-dysphoria-rsd) - Plain-language medical overview of RSD, how it relates to ADHD emotional dysregulation, and why it is not a formal DSM-5 diagnosis.
+- [ADDitude: RSD and ADHD](https://www.additudemag.com/rejection-sensitive-dysphoria-and-adhd/) - Overview of how rejection sensitivity shows up in adults with ADHD and ways to recognize and discuss it with a clinician.
+- [100 Days of Rejection](https://www.rejectiontherapy.com/100-days-of-rejection-therapy) - Jia Jiang's archive of low-stakes everyday asks designed to desensitize the sting of hearing "no."
+- [ShortConvos Rejection Therapy](https://shortconvos.com/rejection-therapy) - Free 15-second voice baseline and 60-second live mic round for practicing taking a blunt "no" in everyday asks; paid pass unlocks all 16 scenarios.
+
 ---
 
 ## ADHD-Specific Knowledge
