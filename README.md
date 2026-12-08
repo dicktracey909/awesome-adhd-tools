@@ -31,8 +31,9 @@ The biggest ADHD bottleneck is often working memory, not motivation. These tools
 - [Google Keep](https://keep.google.com/) - Quick notes that sync everywhere. Checkboxes, voice memos, image capture. Low enough friction for ADHD brains.
 - [Otter.ai](https://otter.ai/) - AI meeting transcription. Stop trying to listen and take notes at the same time.
 - [NotchLive](https://notchlive.app/) - Live captions for Mac that keep the last few lines on screen, so you can pick up the thread of a meeting after your attention drifts. Speech recognition runs on the Mac; captions are free, saved transcripts are paid.
-- [Plainsay](https://plainsay.app) - Native macOS menu bar voice dictation for Apple silicon Macs (macOS 14+): hold a global hotkey or tap to toggle and drop spoken thoughts straight at your cursor in any app. MIT-licensed; on-device WhisperKit and NVIDIA Parakeet v3 local mode is free with no account, with optional hosted Cloud polishing (US$4/month or US$40/year, VAT included).
 - [Notion](https://www.notion.com/) - Powerful but dangerous for ADHD. Works if someone else sets up the system. Fails if you spend three hours designing templates instead of doing things.
+- [Plainsay](https://plainsay.app) - Native macOS menu bar voice dictation for Apple silicon Macs (macOS 14+): hold a global hotkey or tap to toggle and drop spoken thoughts straight at your cursor in any app. MIT-licensed; on-device WhisperKit and NVIDIA Parakeet v3 local mode is free with no account, with optional hosted Cloud polishing (US$4/month or US$40/year, VAT included).
+- [Lector](https://lector.page/) - Offline Android EPUB and PDF reader that pairs natural local text-to-speech with word-by-word highlighting, bold word starts, and focus-line dimming to reduce reading drift. Free tier includes 15 min/day of Studio HD voices and unlimited system TTS with no account required.
 
 ### Why Capture Matters for ADHD
 
@@ -87,6 +88,7 @@ Many ADHD adults have tried app after app. The pattern: excited download, enthus
 - [Onus](https://onus.page/) - Website blocker for Chrome and Edge where work earns play: 25 minutes on work sites buys 10 minutes on blocked ones. Built for people who keep switching hard blockers off. Free plan, paid yearly plan.
 - [Open Stay Focused](https://github.com/xingwudao/open-stay-focused) - Open-source Chrome extension that gives website groups a daily time budget with a live countdown. No account, and browsing data stays on your computer.
 - [Veil](https://yorben.me/veil/) - Free, open-source Mac app that covers the whole screen in frost, except the one or two apps you're working in. A third app has to ask to replace one of them, which puts a pause between the impulse to switch and the switch.
+- [minulo](https://minulo.app/en/) - Hides Instagram Reels and YouTube Shorts on iPhone and Android while the rest of each app keeps working, so checking a message doesn't turn into an hour of short videos. You can hide these feeds for free; Pro adds sleep and work schedules.
 
 ### Time Blindness Tools
 
