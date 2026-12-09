@@ -59,6 +59,7 @@ Working memory, the brain's temporary holding space, only keeps a few items at a
 - [Things 3](https://culturedcode.com/things/) - Opinionated design. The "Today" view forces daily prioritization. Apple only.
 - [Sunsama](https://www.sunsama.com/) - Daily planning ritual that pulls tasks from other tools. The guided "shutdown" routine helps ADHD brains actually stop working.
 - [Super Productivity](https://super-productivity.com/) - Open-source task manager and time tracker with Pomodoro, timeboxing, break reminders and a procrastination helper. No account or cloud sync required.
+- [Hobba](https://gethobba.app/en/adhd/) - Apple-only to-do app that asks instead of nagging: when Today is too full you pick three and the rest moves to tomorrow, a task postponed four times offers to be broken up or set aside, and One Thing at a Time shows a single task with a short timer. Free for up to three projects with no account; more is a one-time purchase, not a subscription.
 
 ### The ADHD App Graveyard Problem
 
