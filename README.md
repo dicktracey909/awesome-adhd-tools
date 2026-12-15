@@ -51,6 +51,7 @@ Working memory, the brain's temporary holding space, only keeps a few items at a
 - [Structured](https://structured.app/) - Visual time blocking with a timeline view. See your whole day at a glance.
 - [Focuh](https://www.focuh.com) - ADHD to-do list and week planner for Mac and the web, with a focus timer and website and app blocking. Free, no subscription.
 - [The Undecider](https://undecider-app.vercel.app) - Decision wheel for decision paralysis. Put your options on a wheel and spin; reacting to an answer is easier than choosing one, and a "wrong" landing tells you what you wanted. Free in the browser, optional paid wheel packs.
+- [Mindpocket Free Tools](https://mindpocket.app/tools) - Seven browser workspaces for ADHD task paralysis and mental clutter, including a visual task-breakdown tree, 5-anchor weekly reset, timed brain dump, dopamine menu, people and gift notes, journal prompts, and a first-step picker, with A4 and US Letter printable PDFs. Free with no account; everything stays in browser memory and exports to Markdown, plain text, or print.
 
 ### General Task Managers (ADHD Considerations)
 
