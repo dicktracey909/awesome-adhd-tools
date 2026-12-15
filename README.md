@@ -73,6 +73,7 @@ Many ADHD adults have tried app after app. The pattern: excited download, enthus
 - [Brain.fm](https://www.brain.fm/) - Music designed for focus. Many ADHD adults swear by it.
 - [Endel](https://endel.io/) - Adaptive soundscapes that respond to time, weather, and heart rate.
 - [myNoise](https://mynoise.net/) - Highly customizable noise generators. White noise, rain, café ambiance. Free.
+- [LofiHood](https://lofihood.com/?utm_source=awesome-adhd-tools&utm_medium=listing&utm_campaign=lofihood-directories) - Mac menu bar lofi player: add rain, vinyl, candle or wind under the music by clicking things in a small illustrated room, and start a 25 or 50 minute focus session. The countdown stays next to the menu bar icon, so the session is visible without another window. Free version; Pro is a one-time purchase.
 
 ### Focus Timers
 
