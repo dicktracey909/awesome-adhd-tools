@@ -89,6 +89,7 @@ Many ADHD adults have tried app after app. The pattern: excited download, enthus
 - [Open Stay Focused](https://github.com/xingwudao/open-stay-focused) - Open-source Chrome extension that gives website groups a daily time budget with a live countdown. No account, and browsing data stays on your computer.
 - [Veil](https://yorben.me/veil/) - Free, open-source Mac app that covers the whole screen in frost, except the one or two apps you're working in. A third app has to ask to replace one of them, which puts a pause between the impulse to switch and the switch.
 - [minulo](https://minulo.app/en/) - Hides Instagram Reels and YouTube Shorts on iPhone and Android while the rest of each app keeps working, so checking a message doesn't turn into an hour of short videos. You can hide these feeds for free; Pro adds sleep and work schedules.
+- [ReClaim](https://play.google.com/store/apps/details?id=com.reclaim.launcher) - Free minimalist Android launcher that replaces the busy home screen with a calm text list and puts a short pause in front of distracting apps, so opening one takes a moment of thought. It can also block apps on a schedule.
 
 ### Time Blindness Tools
 
