@@ -28,6 +28,7 @@ The biggest ADHD bottleneck is often working memory, not motivation. These tools
 
 - [JotBud Brain Dump](https://jotbud.com/brain-dump) - Type everything on your mind, then sort it into Now, Soon, Someday and Let go. Free, no account, with a printable brain dump template.
 - [Apple Reminders](https://apps.apple.com/us/app/reminders/id1108187841) - Dead simple and voice-activated via Siri. "Hey Siri, remind me to call the dentist tomorrow at 9am." Zero-friction capture.
+- [Ari](https://alxvasilevvv.github.io/ari-personal-assistant/) - iOS voice assistant that calls you back as a reminder: say or text what to remember and Ari rings your phone, so reminders land even when you are heads-down in something. Free tier; disclosure: added by the developer.
 - [Google Keep](https://keep.google.com/) - Quick notes that sync everywhere. Checkboxes, voice memos, image capture. Low enough friction for ADHD brains.
 - [Otter.ai](https://otter.ai/) - AI meeting transcription. Stop trying to listen and take notes at the same time.
 - [NotchLive](https://notchlive.app/) - Live captions for Mac that keep the last few lines on screen, so you can pick up the thread of a meeting after your attention drifts. Speech recognition runs on the Mac; captions are free, saved transcripts are paid.
