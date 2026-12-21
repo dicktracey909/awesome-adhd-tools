@@ -89,6 +89,7 @@ Many ADHD adults have tried app after app. The pattern: excited download, enthus
 - [Open Stay Focused](https://github.com/xingwudao/open-stay-focused) - Open-source Chrome extension that gives website groups a daily time budget with a live countdown. No account, and browsing data stays on your computer.
 - [Veil](https://yorben.me/veil/) - Free, open-source Mac app that covers the whole screen in frost, except the one or two apps you're working in. A third app has to ask to replace one of them, which puts a pause between the impulse to switch and the switch.
 - [minulo](https://minulo.app/en/) - Hides Instagram Reels and YouTube Shorts on iPhone and Android while the rest of each app keeps working, so checking a message doesn't turn into an hour of short videos. You can hide these feeds for free; Pro adds sleep and work schedules.
+- [CalmGadget](https://calmgadget.com/) - Free web lookup tool for comparing 51 minimalist phones, E-Ink handsets, and physical NFC blockers by carrier support (AT&T, Verizon, T-Mobile, EU), WhatsApp, work 2FA, and 2-year OS cost. Helps people who keep bypassing software blockers switch to hardware friction without losing banking or work 2FA.
 
 ### Time Blindness Tools
 
