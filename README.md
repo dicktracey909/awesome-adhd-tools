@@ -89,6 +89,7 @@ Many ADHD adults have tried app after app. The pattern: excited download, enthus
 - [Open Stay Focused](https://github.com/xingwudao/open-stay-focused) - Open-source Chrome extension that gives website groups a daily time budget with a live countdown. No account, and browsing data stays on your computer.
 - [Veil](https://yorben.me/veil/) - Free, open-source Mac app that covers the whole screen in frost, except the one or two apps you're working in. A third app has to ask to replace one of them, which puts a pause between the impulse to switch and the switch.
 - [minulo](https://minulo.app/en/) - Hides Instagram Reels and YouTube Shorts on iPhone and Android while the rest of each app keeps working, so checking a message doesn't turn into an hour of short videos. You can hide these feeds for free; Pro adds sleep and work schedules.
+- [PurposeGate](https://purposegate.com) - iPhone app blocker that answers an impulsive tap with a short pause and a question, "what did you mean to do?", during the hours you choose. You can still unlock an app for a few minutes, so you don't have to switch the blocker off when you really need it, and the free plan blocks apps without an account.
 
 ### Time Blindness Tools
 
