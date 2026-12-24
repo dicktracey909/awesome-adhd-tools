@@ -51,6 +51,7 @@ Working memory, the brain's temporary holding space, only keeps a few items at a
 - [Structured](https://structured.app/) - Visual time blocking with a timeline view. See your whole day at a glance.
 - [Focuh](https://www.focuh.com) - ADHD to-do list and week planner for Mac and the web, with a focus timer and website and app blocking. Free, no subscription.
 - [The Undecider](https://undecider-app.vercel.app) - Decision wheel for decision paralysis. Put your options on a wheel and spin; reacting to an answer is easier than choosing one, and a "wrong" landing tells you what you wanted. Free in the browser, optional paid wheel packs.
+- [Typeback](https://apps.apple.com/app/id6823229930) - AI keyboard for iPhone for the messages you keep putting off because starting the reply is the hard part: share the chat and it suggests three replies in your own voice to edit and send yourself. Free on the App Store, no account.
 
 ### General Task Managers (ADHD Considerations)
 
