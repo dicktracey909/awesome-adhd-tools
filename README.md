@@ -136,6 +136,7 @@ ADHD isn't just attention. It also affects emotion regulation, sensitivity to re
 - [Calm](https://www.calm.com/) - Meditation and sleep stories. The "Daily Calm" is short enough for ADHD attention spans.
 - [Headspace](https://www.headspace.com/) - Guided meditation with short sessions (3-5 minutes).
 - [Daylio](https://daylio.net/) - Mood tracking without writing. Tap icons instead of journaling.
+- [Breathing Moon](https://www.phasesofvidya.com/games/breathing-moon/) - Free breathing pacer in the browser: follow a moon as it grows and fades for 30, 60 or 90 seconds. Short enough to use mid-overwhelm, with no account.
 
 ### Rejection Sensitive Dysphoria (RSD)
 
