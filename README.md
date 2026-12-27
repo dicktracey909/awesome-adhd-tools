@@ -80,6 +80,7 @@ Many ADHD adults have tried app after app. The pattern: excited download, enthus
 - [Pomofocus](https://pomofocus.io/) - Simple 25/5 Pomodoro timer in the browser. The Pomodoro technique helps because it makes the work feel finite.
 - [Flow](https://www.flow.app/) - Pomodoro timer for Mac with menu bar integration.
 - [NEDIO](https://nedio.xyz/) - Free online Pomodoro timer with focus music: press play and the music and timer start together. A visible countdown makes the session feel finite.
+- [Phases of Vidya Focus Timer](https://www.phasesofvidya.com/tools/focus-timer/) - Free browser timer that asks you to write down one task before you start. Change the focus and rest lengths to suit your attention that day; a soft chime ends each one. No account.
 
 ### Website & App Blockers
 
