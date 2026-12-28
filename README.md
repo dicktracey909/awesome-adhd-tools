@@ -34,6 +34,7 @@ The biggest ADHD bottleneck is often working memory, not motivation. These tools
 - [Notion](https://www.notion.com/) - Powerful but dangerous for ADHD. Works if someone else sets up the system. Fails if you spend three hours designing templates instead of doing things.
 - [Plainsay](https://plainsay.app) - Native macOS menu bar voice dictation for Apple silicon Macs (macOS 14+): hold a global hotkey or tap to toggle and drop spoken thoughts straight at your cursor in any app. MIT-licensed; on-device WhisperKit and NVIDIA Parakeet v3 local mode is free with no account, with optional hosted Cloud polishing (US$4/month or US$40/year, VAT included).
 - [Lector](https://lector.page/) - Offline Android EPUB and PDF reader that pairs natural local text-to-speech with word-by-word highlighting, bold word starts, and focus-line dimming to reduce reading drift. Free tier includes 15 min/day of Studio HD voices and unlimited system TTS with no account required.
+- [Panawe](https://panawe.com/en/voice-typing) - Dictation for Mac, Windows, iPhone and Android: say a thought and it is typed where your cursor is, so you can get it down before it slips away. Needs an account and internet (speech is processed in the cloud); free for 4,000 words a week, unlimited for US$5/month.
 
 ### Why Capture Matters for ADHD
 
