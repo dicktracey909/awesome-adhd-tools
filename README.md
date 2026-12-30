@@ -110,6 +110,7 @@ Time blindness, the difficulty of feeling time pass, is one of ADHD's most disru
 - [Streaks](https://streaks.app/) - Simple and visual, with a maximum of 12 habits. The limit prevents over-committing.
 - [Open Habit](https://getopenhabit.com/) - Free, open-source habit tracker for iPhone. Check in from a Home Screen widget without opening the app; missed days stay blank instead of being marked as failures.
 - [JotBud Dopamine Menu](https://jotbud.com/dopamine-menu) - Build a printable dopamine menu of starters, mains, sides, desserts and specials from 56 ideas or your own, for the moments you need a quick lift. Free, no account.
+- [Focusloops Sunday Reset](https://focusloops.itch.io/sunday-reset-planner) - Free 10-minute weekly reset page with a brain dump, three tasks for the week and a first step for Monday, for people with ADHD who need to restart after a week goes off plan.
 
 ### Why Habits Are Harder with ADHD
 
