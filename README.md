@@ -110,6 +110,7 @@ Time blindness, the difficulty of feeling time pass, is one of ADHD's most disru
 - [Streaks](https://streaks.app/) - Simple and visual, with a maximum of 12 habits. The limit prevents over-committing.
 - [Open Habit](https://getopenhabit.com/) - Free, open-source habit tracker for iPhone. Check in from a Home Screen widget without opening the app; missed days stay blank instead of being marked as failures.
 - [JotBud Dopamine Menu](https://jotbud.com/dopamine-menu) - Build a printable dopamine menu of starters, mains, sides, desserts and specials from 56 ideas or your own, for the moments you need a quick lift. Free, no account.
+- [Avela Meds](https://moretea-lab.tech/en/avela/) - Offline-first medication reminder for iPhone and Apple Watch with Lock Screen widgets, refill stock tracking, and every-other-day schedules. Designed for quick one-tap dose confirmation when working memory slips, with no account, no ads, and no guilt streaks; free core with optional Pro upgrade.
 
 ### Why Habits Are Harder with ADHD
 
